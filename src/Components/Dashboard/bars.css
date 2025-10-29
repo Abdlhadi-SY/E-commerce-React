@@ -1,0 +1,64 @@
+.top-bar,
+.side-bar{
+    display: flex;
+    box-shadow: 0 0 2px 0 rgba(0, 0, 0, 0.2);
+    flex-wrap: wrap;
+}
+a{
+    text-decoration: none;
+}
+.top-bar{
+    height: 100px;
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+    position: absolute;
+    justify-content: space-between;
+}
+.side-bar{
+    width: 270px;
+    top: 100px;
+    height: 100vh;
+    align-content: flex-start;
+    transition: 0.3s;
+    padding-inline: 10px;
+    background: white;
+}
+.side-bar .active{
+    background-color: #e7e9f2;
+    border-radius: 6px;
+}
+.side-bar .active:hover{
+    color: rgb(13, 110, 253);
+}
+.nav{
+    display: flex;
+    width: 100%;
+    height: fit-content;
+    align-items: center;
+    transition: 0.3s;
+    padding: 10px;
+    margin: 7px 0;
+    flex-wrap: nowrap;
+}
+
+.m-0-10{
+    margin: 0 10px;
+}
+.top-l{
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.role{
+    width: 150px;
+    border: none;
+    background: rgb(13, 110, 253);
+    color: white;
+    border-radius: 6px;
+    padding: 10px 3px;
+    margin-bottom: 22px;
+    outline: none;
+}

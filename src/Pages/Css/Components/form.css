@@ -1,0 +1,107 @@
+.reg-log{
+    height: 35rem;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgb(0,0,0,0.3);
+    padding: 20px;
+}
+.addItem .half{
+    width: 50%;
+    margin-top: 10px;
+}
+.reg-log .half h1{
+    margin: 5px 0;
+    color: #0d6efd;
+}
+.reg-log .half > div,
+.addItem .half > div{
+    position: relative;
+}
+.reg-log .half div label,
+.reg-log .half div input,
+.addItem .half div label,
+.addItem .half div input{
+    display: block;
+    width: 100%;
+    outline: none;
+    border: 3px solid transparent;
+}
+.reg-log .half div input,
+.addItem .half div input{
+    box-shadow: 0 0 10px rgb(199, 195, 195) inset;
+    padding: 15px 10px;
+    border-radius: 4px;
+
+}
+.reg-log .half div input:focus:valid{
+    border-bottom: 3px solid #0d6efd;
+}
+.reg-log .half div input:focus:not(:valid){
+    border-bottom: 3px solid red;
+}
+.addItem .half div input:focus:valid{
+    border-bottom: 3px solid #0d6efd;
+}
+.addItem .half div input:focus:not(:valid){
+    border-bottom: 3px solid red;
+}
+.reg-log .half div label,
+.addItem .half div label{
+    font-size: 16px;
+    font-weight: bold;
+    visibility: hidden;
+    position: relative;
+    transition: 0.3s;
+    opacity: 0;
+    top:0;
+}
+.reg-log .half div label{
+    color: #0d6efd;
+}
+.addItem .half div label{
+    color: #0d6efd;
+}
+.reg-log .half div input:not(:placeholder-shown) + label,
+.addItem .half div input:not(:placeholder-shown) + label{
+    visibility: visible;
+    top: -80px;
+    opacity: 1;
+}
+.reg-log button,
+.addItem button,
+.go-reg-log,
+.gohome{
+    display: block;
+    width: 50%;
+    margin: 10px auto;
+    color: white;
+    padding: 6px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.reg-log button,
+.go-reg-log{
+    background-color: #0d6efd;
+}
+.addItem button,
+.gohome{
+    background-color: #0d6efd;
+}
+.reg-log button:hover,
+.go-reg-log:hover{
+    background-color: #0d6efd;
+}
+.addItem button:hover{
+    background-color: #094cb1;
+
+}
+@media (max-width: 768px) {
+    .reg-log {
+        background-image: linear-gradient(rgba(255, 255, 255, 0.682) 0%,rgba(255, 255, 255, 0.479) 50%),url("../../../../andi-rieger-vfEqA8sKe6A-unsplash.jpg");
+    }
+    .reg-log .half{
+        width: 100%;
+    }
+}
